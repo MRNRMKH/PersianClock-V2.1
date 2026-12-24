@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">روزنگار</string>
+    <string name="widget_small_name">روزنگار (کوچک)</string>
+    <string name="widget_medium_name">روزنگار (متوسط)</string>
+    <string name="widget_large_name">روزنگار (بزرگ)</string>
+    <string name="widget_desc">ساعت زنده و تاریخ شمسی روزنگار با ارقام فارسی</string>
+</resources>
